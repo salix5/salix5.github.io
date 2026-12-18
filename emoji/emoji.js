@@ -53,7 +53,7 @@ function generate_url() {
 		}
 	}
 	else if (results.length > 0) {
-		const size = 48;
+		const size = 64;
 		for (const match of results) {
 			const id = match[2];
 			const timestamp = get_discord_timestamp(id);
